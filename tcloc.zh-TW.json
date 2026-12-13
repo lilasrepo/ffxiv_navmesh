@@ -1,0 +1,43 @@
+{
+  "_config": {
+    "project": "vnavmesh",
+    "pi_expr": "global::Navmesh.Service.PluginInterface",
+    "include": [
+      "Config.cs",
+      "MainWindow.cs"
+    ],
+    "extra_calls": {
+      "ImRaii.TabItem": {
+        "args": [
+          0
+        ],
+        "kind": "L"
+      }
+    }
+  },
+  "strings": {
+    "Automatically load/build navigation data when changing zones": "切換區域時自動載入／建立導航資料",
+    "Enable DTR bar": "啟用 DTR 狀態列",
+    "Show detailed query status in DTR": "在 DTR 狀態列顯示詳細的查詢狀態",
+    "Align camera to movement direction": "鏡頭朝向移動方向",
+    "Camera height (degrees)": "鏡頭高度（度）",
+    "Show active waypoints": "顯示目前的路徑點",
+    "Always visualize game collision": "一律顯示遊戲碰撞",
+    "Cancel current path on player movement input": "玩家手動移動時取消目前路徑",
+    "Stop pathing when stuck": "卡住時停止尋路",
+    "Max cores used during mesh build": "建立導航網格時最多使用的核心數",
+    "0 = use all available; positive number = use that many cores; negative number = leave that many cores idle": "0 = 使用全部核心；正數 = 使用該數量的核心；負數 = 保留該數量的核心閒置",
+    "Stuck tolerance (yalms/second)": "卡住判定容許值（星碼／秒）",
+    "The minimum distance the object must move each frame to avoid being considered stuck.": "每一幀至少要移動多少距離才不會被判定為卡住。",
+    "Stuck timeout (ms)": "卡住逾時（ms）",
+    "How long you can remain under the stuck threshold before stopping.": "低於卡住判定值多久之後停止。",
+    "Retry pathing after stop": "停止後重新尋路",
+    "If enabled, the agent will attempt to re-path after being considered stuck.": "啟用後，被判定為卡住時會嘗試重新規劃路徑。",
+    "Randomness Multiplier": "隨機性倍率",
+    "Config": "設定",
+    "Layout": "",
+    "Collision": "",
+    "Navmesh manager": "",
+    "Navmesh custom": ""
+  }
+}

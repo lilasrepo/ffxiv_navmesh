@@ -68,19 +68,19 @@ public class MainWindow : Window, IDisposable
 		{
 			if (tabs)
 			{
-				using (var tab = ImRaii.TabItem("Config"))
+				using (var tab = ImRaii.TabItem(TcLoc.L("Config")))
 					if (tab)
 						Service.Config.Draw();
-				using (var tab = ImRaii.TabItem("Layout"))
+				using (var tab = ImRaii.TabItem(TcLoc.L("Layout")))
 					if (tab)
 						_debugLayout.Draw();
-				using (var tab = ImRaii.TabItem("Collision"))
+				using (var tab = ImRaii.TabItem(TcLoc.L("Collision")))
 					if (tab)
 						_debugGameColl.Draw();
-				using (var tab = ImRaii.TabItem("Navmesh manager"))
+				using (var tab = ImRaii.TabItem(TcLoc.L("Navmesh manager")))
 					if (tab)
 						_debugNavmeshManager.Draw();
-				using (var tab = ImRaii.TabItem("Navmesh custom"))
+				using (var tab = ImRaii.TabItem(TcLoc.L("Navmesh custom")))
 					if (tab)
 						_debugNavmeshCustom.Draw();
 			}
