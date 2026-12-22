@@ -22,7 +22,7 @@ public sealed class Plugin : IDalamudPlugin
     private IPCProvider _ipcProvider;
 
     public Plugin(IDalamudPluginInterface dalamud)
-    {
+    { TcMenu.Init(dalamud);
         if (!dalamud.ConfigDirectory.Exists)
             dalamud.ConfigDirectory.Create();
         var dalamudRoot = dalamud.GetType().Assembly.

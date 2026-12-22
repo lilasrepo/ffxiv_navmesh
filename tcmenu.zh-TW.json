@@ -1,0 +1,16 @@
+{
+  "project": "vnavmesh",
+  "hook": {
+    "file": "vnavmesh/Plugin.cs",
+    "after": "public Plugin(IDalamudPluginInterface dalamud)\n    {",
+    "expr": "dalamud"
+  },
+  "Punchline": {
+    "en": "Move around!",
+    "zh": "四處移動！"
+  },
+  "Description": {
+    "en": "Utility to automatically move the character around in the world, skilfully avoiding any obstacles.",
+    "zh": "自動移動角色的工具，能巧妙避開各種障礙物。"
+  }
+}
