@@ -9,7 +9,7 @@ internal static class TcMenu
     // property, English fallback, zh-TW
     private static readonly string[][] Texts =
     {
-        new[] { "Punchline", "Move around!", "四處移動！" },
+        new[] { "Punchline", "Move around!", "自動尋路並避開障礙，許多自動化插件都需要它。" },
         new[] { "Description", "Utility to automatically move the character around in the world, skilfully avoiding any obstacles.", "自動移動角色的工具，能巧妙避開各種障礙物。" },
     };
 
