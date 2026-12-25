@@ -1,54 +1,49 @@
-# vnavmesh（繁中移植版 · TC13） / Traditional-Chinese Port
+# vnavmesh（繁中服移植版）
 
-> 動起來！<br>
-> Move around!
+自動移動角色並避開障礙物。多數人安裝它，是因為 AutoDuty、Questionable 等插件需要它來尋路。
 
-**繁體中文**：這是 **[vnavmesh](https://github.com/awgil/ffxiv_navmesh)** 的繁體中文客戶端移植版，對應 **FFXIV 7.20 / yanmucorp Dalamud API13（.NET 9）**。本專案僅做相容性移植，**非官方、非原作維護**；所有原始功能與設計著作權歸原作者 **veyn**。
+這是 [awgil/ffxiv_navmesh](https://github.com/awgil/ffxiv_navmesh) 的非官方移植版，供繁體中文版 FFXIV 使用。所有插件的安裝方式和說明請看[插件總覽](https://github.com/lilasrepo/DalamudPlugins#readme)。
 
-**English**: A Traditional-Chinese-client port of **[vnavmesh](https://github.com/awgil/ffxiv_navmesh)** targeting **FFXIV 7.20 / yanmucorp Dalamud API13 (.NET 9)**. Compatibility port only — **unofficial and not maintained by the original author**. All original work © **veyn**.
+## 功能
+
+- 自動走路或飛行到指定地點
+- 提供尋路功能給其他插件使用
+
+## 安裝
+
+1. 在遊戲內輸入 `/xlsettings`，切到「實驗性功能」分頁。
+2. 在「自訂插件存放庫」貼上下面的網址，按 **+**，再儲存。
+
+   ```
+   https://raw.githubusercontent.com/lilasrepo/DalamudPlugins/main/pluginmaster.json
+   ```
+
+3. 輸入 `/xlplugins`，搜尋 **vnavmesh** 並安裝。
+
+## 使用方式
+
+安裝後不需要設定，其他插件會自動使用它。第一次進入某個區域時要先建立導航資料，請稍等一下。
+
+| 指令 | 說明 |
+|---|---|
+| `/vnav moveflag` | 走到地圖旗標 |
+| `/vnav flyflag` | 飛到地圖旗標 |
+| `/vnav movetarget` | 走到目前選取的目標 |
+| `/vnav stop` | 停止移動 |
+| `/vnav rebuild` | 重建目前區域的導航資料（尋路異常時使用） |
+| `/vnav` | 開啟除錯視窗 |
+
+## 問題回報
+
+請到 [DalamudPlugins 的 Issues](https://github.com/lilasrepo/DalamudPlugins/issues) 回報，**不要回報給原作者**。
+
+## 原作者與授權
+
+- 原作者：veyn
+- 原始 repo：[awgil/ffxiv_navmesh](https://github.com/awgil/ffxiv_navmesh)
+- 授權依原始 repo 為準，著作權屬於原作者。
+- 使用第三方插件可能違反遊戲規範，請自行評估並承擔風險。
 
 ---
 
-## 這是什麼 / About
-
-自動讓角色在世界中移動並巧妙避開各種障礙物，是許多自動化插件（如 AutoDuty、Questionable）的尋路基礎。
-
-Automatically moves your character around the world while skilfully avoiding obstacles — the navigation backbone for many automation plugins (AutoDuty, Questionable, …).
-
-## 安裝 / Installation
-
-**繁體中文**
-1. 使用 **XIVTCLauncher** 啟動繁體中文客戶端。
-2. 遊戲內輸入 `/xlsettings` → 切到 **Experimental** 分頁 → **Custom Plugin Repositories（自訂插件庫）**。
-3. 貼上下列網址並按 **+** 儲存：
-   ```
-   https://raw.githubusercontent.com/lilasrepo/DalamudPlugins/main/pluginmaster.json
-   ```
-4. 輸入 `/xlplugins`，搜尋 **vnavmesh (TC13)** → 安裝 → 啟用。
-
-**English**
-1. Launch the Traditional-Chinese client with **XIVTCLauncher**.
-2. In-game, type `/xlsettings` → **Experimental** tab → **Custom Plugin Repositories**.
-3. Add this URL and save with **+**:
-   ```
-   https://raw.githubusercontent.com/lilasrepo/DalamudPlugins/main/pluginmaster.json
-   ```
-4. Type `/xlplugins`, search **vnavmesh (TC13)** → Install → Enable.
-
-## 對應版本 / Compatibility
-
-| 項目 / Item | 版本 / Version |
-|---|---|
-| 遊戲 / Game | FFXIV 7.20（繁中客戶端 / TC client） |
-| Dalamud | yanmucorp API13（.NET 9） |
-| 移植自上游 / Ported from upstream | v1.2.3.5 |
-
-## 原作與授權 / Credits & License
-
-本專案 fork 自 **[awgil/ffxiv_navmesh](https://github.com/awgil/ffxiv_navmesh)**，授權沿用上游；所有原始功能著作權歸 **veyn**。<br>
-Forked from **[awgil/ffxiv_navmesh](https://github.com/awgil/ffxiv_navmesh)**. License follows upstream; all original work © **veyn**.
-
-## 免責聲明 / Disclaimer
-
-第三方插件，使用風險自負。**移植相關問題請回報到本 repo 的 Issues，請勿打擾上游原作者。**<br>
-Third-party plugin — use at your own risk. **For port-specific issues please open an Issue here; do not contact the upstream author.**
+**English**: Unofficial port of [awgil/ffxiv_navmesh](https://github.com/awgil/ffxiv_navmesh) for the Traditional Chinese FFXIV client. All original work belongs to its authors. Please report problems with this port [here](https://github.com/lilasrepo/DalamudPlugins/issues), not to the original authors.
