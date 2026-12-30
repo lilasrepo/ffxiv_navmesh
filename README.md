@@ -1,6 +1,6 @@
 # vnavmesh（繁中服移植版）
 
-自動移動角色並避開障礙物。多數人安裝它，是因為 AutoDuty、Questionable 等插件需要它來尋路。
+自動移動角色並避開障礙物。多數人安裝它，是因為 AutoDuty、Ice's Cosmic Exploration 等插件需要它來尋路。
 
 這是 [awgil/ffxiv_navmesh](https://github.com/awgil/ffxiv_navmesh) 的非官方移植版，供繁體中文版 FFXIV 使用。所有插件的安裝方式和說明請看[插件總覽](https://github.com/lilasrepo/DalamudPlugins#readme)。
 
