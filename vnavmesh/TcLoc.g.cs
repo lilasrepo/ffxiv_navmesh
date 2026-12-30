@@ -13,7 +13,7 @@ internal static class TcLoc
     {
         get
         {
-            try { return global::Navmesh.Service.PluginInterface?.UiLanguage == "tw"; }
+            try { return global::Navmesh.Service.PluginInterface?.UiLanguage is "tw" or "zh"; }
             catch { return false; }
         }
     }
