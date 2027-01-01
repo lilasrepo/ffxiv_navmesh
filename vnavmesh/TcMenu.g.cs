@@ -9,8 +9,8 @@ internal static class TcMenu
     // property, English fallback, zh-TW
     private static readonly string[][] Texts =
     {
-        new[] { "Punchline", "Retiring soon: please switch to MappingTheRealm (MTR).", "即將退役，請改用 MappingTheRealm（MTR）。" },
-        new[] { "Description", "Retiring soon: please install MappingTheRealm (MTR) and disable vnavmesh. MTR answers the navigation calls of most plugins that use vnavmesh.\n\nKeep vnavmesh for now if you use Ice's Cosmic Exploration or BossMod's automatic obstacle maps: they still need it.\n\nUtility to automatically move the character around in the world, skilfully avoiding any obstacles.", "即將退役：請安裝 MappingTheRealm（MTR），再停用 vnavmesh。多數使用 vnavmesh 尋路的插件，MTR 都能接手。\n\n如果你使用 Ice's Cosmic Exploration，或 BossMod 的自動障礙地圖，請先保留 vnavmesh，它們目前仍需要它。\n\n自動移動角色的工具，能巧妙避開各種障礙物。" },
+        new[] { "Punchline", "No longer updated, to be removed with API14. Please switch to MappingTheRealm (MTR).", "已停止更新，API14 改版時移除，請改用 MappingTheRealm（MTR）。" },
+        new[] { "Description", "No longer updated. It will be removed from this repository with the API14 update. Please install MappingTheRealm (MTR) and disable vnavmesh. MTR answers the navigation calls of most plugins that use vnavmesh.\n\nKeep vnavmesh for now if you use Ice's Cosmic Exploration or BossMod's automatic obstacle maps: they still need it.\n\nUtility to automatically move the character around in the world, skilfully avoiding any obstacles.", "已停止更新，API14 改版時會從這個存放庫移除。請安裝 MappingTheRealm（MTR），再停用 vnavmesh。多數使用 vnavmesh 尋路的插件，MTR 都能接手。\n\n如果你使用 Ice's Cosmic Exploration，或 BossMod 的自動障礙地圖，請先保留 vnavmesh，它們目前仍需要它。\n\n自動移動角色的工具，能巧妙避開各種障礙物。" },
     };
 
     private static readonly string?[] Original = new string?[Texts.Length];

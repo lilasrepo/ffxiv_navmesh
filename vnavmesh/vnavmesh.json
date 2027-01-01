@@ -1,8 +1,8 @@
 {
   "Author": "veyn",
   "Name": "vnavmesh",
-  "Punchline": "Retiring soon: please switch to MappingTheRealm (MTR).",
-  "Description": "Retiring soon: please install MappingTheRealm (MTR) and disable vnavmesh. MTR answers the navigation calls of most plugins that use vnavmesh.\n\nKeep vnavmesh for now if you use Ice's Cosmic Exploration or BossMod's automatic obstacle maps: they still need it.\n\nUtility to automatically move the character around in the world, skilfully avoiding any obstacles.",
+  "Punchline": "No longer updated, to be removed with API14. Please switch to MappingTheRealm (MTR).",
+  "Description": "No longer updated. It will be removed from this repository with the API14 update. Please install MappingTheRealm (MTR) and disable vnavmesh. MTR answers the navigation calls of most plugins that use vnavmesh.\n\nKeep vnavmesh for now if you use Ice's Cosmic Exploration or BossMod's automatic obstacle maps: they still need it.\n\nUtility to automatically move the character around in the world, skilfully avoiding any obstacles.",
   "InternalName": "vnavmesh",
   "ApplicableVersion": "any",
   "IconUrl": "https://raw.githubusercontent.com/awgil/ffxiv_navmesh/8dab2e675e51a03b1827d94e77616a8144892a72/icon2.png",

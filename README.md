@@ -33,6 +33,8 @@
 | `/vnav rebuild` | 重建目前區域的導航資料（尋路異常時使用） |
 | `/vnav` | 開啟除錯視窗 |
 
+**注意**：已停止更新，API14 改版時會從這個存放庫移除，請改用 [MappingTheRealm](https://github.com/lilasrepo/MappingTheRealm)。如果你使用 Ice's Cosmic Exploration，或 Boss Mod 的自動障礙地圖，請先保留 vnavmesh。
+
 ## 問題回報
 
 請到 [DalamudPlugins 的 Issues](https://github.com/lilasrepo/DalamudPlugins/issues) 回報，**不要回報給原作者**。
